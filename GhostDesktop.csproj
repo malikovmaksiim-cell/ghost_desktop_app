@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <ApplicationManifest>App\app.manifest</ApplicationManifest>
+    <ApplicationIcon Condition="Exists('App\Boo.ico')">App\Boo.ico</ApplicationIcon>
+    <Version>0.1.0</Version>
+    <Product>Ghost Desktop</Product>
+    <Description>Бу — маленькое привидение для рабочего стола</Description>
+    <EnableSingleFileAnalyzer>false</EnableSingleFileAnalyzer>
+    <!-- WPF owns the process. Forms is used only for the tray and screen bounds. -->
+    <NoWarn>$(NoWarn);WFAC010</NoWarn>
+    <DebugType>embedded</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="App\*.cs" />
+    <Page Include="App\*.xaml" />
+    <InternalsVisibleTo Include="Checks" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,28 @@
+# .NET build outputs
+[Bb]in/
+[Oo]bj/
+dist/
+publish/
+artifacts/
+TestResults/
+*.pdb
+*.log
+
+# Local editor settings
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.rsuser
+
+# Local environment and signing files
+.env
+.env.*
+!.env.example
+*.pfx
+*.p12
+*.snk
+*.key
+Thumbs.db
+Desktop.ini
